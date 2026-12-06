@@ -51,8 +51,10 @@
 
 | 项目 | 用到了什么 |
 | --- | --- |
-| H2H（桌面下载工具，仓库 `Ishtar-Gate/H2H`） | 应用里的「支持作者」页，图片和文字是在接入这里之前复制进去的，位置在 `app/src/app/configs/sponsor.config.ts`、`app/public/sponsor/` 和 `app/public/locales/*/sponsor.json`。需要手动同步 |
+| ig-framework（@ig 框架，仓库 `Ishtar-Gate/ig-framework`） | 关于页与支持作者页：`sponsor.json`（发布名义与赞助方式）、`locales/*.json` 与 `qr/`，连同 `author/`，由框架的 `pnpm identity <这个仓库的目录>` 复制进 `src/@ig/components/DeveloperCard/identity/` 与 `src/@ig/components/SupportAuthor/identity/`，再经 `pnpm ig` 带给用 @ig 的项目。需要在框架里手动运行一次 |
+| H2H（桌面下载工具，仓库 `Ishtar-Gate/H2H`） | 应用的关于页与「支持作者」页，用的是 @ig 框架的整页组件，这里的数据全部经框架带入（见上面 ig-framework 一行），H2H 自己不再复制这里的文件。随框架升级（`pnpm ig`）同步，不用单独跟进 |
 | mantyke（Mantine 扩展组件，仓库 `Toshinaki/mantyke`） | README 片段：根目录 `README.md`（en）、`docs/README.zh-CN.md`（zh）、`packages/*/README.md`（en）；`packages/*/package.json` 的 `funding`；`.github/FUNDING.yml`；文档站的赞助页复制了 `sponsor.json`、`locales/en.json` 和 `qr/`，位置在 `apps/docs/sponsor/`。**自动同步**：mantyke 每周一的依赖升级工作流会运行 `.github/scripts/sync-sponsor.mjs`，下载这里的最新内容覆盖上面这些文件，有变化时放进每周的 PR，不用手动跟进 |
+| ishtar-gate（小工具和小游戏的网站，仓库 `Ishtar-Gate/ishtar-gate`） | 关于页的开发者区块，只用了 `publisher`：两个链接复制到 `apps/web/src/app/configs/about.config.ts`，名称、介绍和链接的文字复制到 `apps/web/public/locales/*/about.json` 的 `developer`。还没有「支持作者」页，付款方式和二维码没有用到。需要手动同步 |
 
 ## 改了之后要做的事
 
