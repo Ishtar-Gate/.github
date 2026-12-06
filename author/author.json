@@ -1,0 +1,11 @@
+{
+  "name": "Toshinaki",
+  "avatar": "avatar.webp",
+  "site": "https://re-jeunesse.org/",
+  "social": [
+    { "platform": "github", "username": "Toshinaki", "url": "https://github.com/Toshinaki" },
+    { "platform": "npm", "username": "toshinaki", "url": "https://www.npmjs.com/~toshinaki" },
+    { "platform": "x", "username": "shaduking", "url": "https://x.com/shaduking" },
+    { "platform": "facebook", "username": "jm.wang42", "url": "https://www.facebook.com/jm.wang42" }
+  ]
+}
