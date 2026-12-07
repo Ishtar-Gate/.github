@@ -25,6 +25,7 @@
 | `.github/FUNDING.yml` | GitHub 仓库页「Sponsor」按钮用的配置，只有两行：`github: Ishtar-Gate`（GitHub Sponsors 账号）和 `ko_fi: ishtar_gate`（Ko-fi 账号） |
 | `profile/README.md`（生成） | 组织主页上显示的赞助页，只有不用翻译的内容：语言切换链接、四种付款方式的表格（只有徽章和二维码两行，没有一句话说明那一行，因为说明要翻译；徽章上的名称写成「微信 / WeChat」这样的中英对照）、作者网站 |
 | `profile/README.<语言>.md`（生成） | 各语言的完整介绍：发布者介绍、作者网站、付款方式的表格、其他支持方式 |
+| `author/` | 作者本人的名片（名字、头像、标签、职业、个人网站和社交账号），不属于赞助信息，但 @ig 框架和它一起复制。文件说明见 `author/README.md` |
 | `sponsor/sponsor.json` | 不随语言变的数据：作者网站和组织的 GitHub 地址，以及四种付款方式的 `id`、种类（`link` 是能在浏览器打开的链接，`qr` 是只能扫码的收款码）、链接和二维码路径 |
 | `sponsor/locales/<语言>.json` | 随语言变的文字：`publisher`（发布者的名称、简称、介绍、链接的显示文字）、`methods`（各付款方式的名称和一句话说明，键和 `sponsor.json` 里的 `id` 一一对应）、`methodsTitle`（付款方式一节的标题）、`profile`（只有各语言介绍页用的句子）、`snippet`（只有 README 片段用的句子） |
 | `sponsor/qr/` | 四张二维码图片。微信、支付宝是收款码，只截了二维码那一块，不带昵称和实名；Ko-fi、GitHub Sponsors 是由它们的链接生成的二维码，链接变了要重新生成，做法见下面「改了之后要做的事」 |
